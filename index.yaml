@@ -2473,6 +2473,31 @@ entries:
     - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.20.0/linkerd-enterprise-control-plane-2.20.0.tgz
     version: 2.20.0
   - apiVersion: v2
+    appVersion: enterprise-2.19.16
+    created: "2026-12-21T14:51:36.754715171Z"
+    dependencies:
+    - name: partials
+      repository: file://../partials
+      version: 0.1.0
+    description: Buoyant Enterprise Linkerd
+    digest: d2b8f4e0aae34ef9a2f139aafc615dcd480b6eb4228644734806849bb0c7dbe6
+    home: https://buoyant.io
+    icon: https://helm.buoyant.cloud/buoyant-icon.svg
+    keywords:
+    - linkerd
+    - Buoyant
+    - Service Mesh
+    kubeVersion: '>=1.22.0-0'
+    maintainers:
+    - email: info@buoyant.io
+      name: BuoyantIO
+      url: https://buoyant.io
+    name: linkerd-enterprise-control-plane
+    type: application
+    urls:
+    - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.19.16/linkerd-enterprise-control-plane-2.19.16.tgz
+    version: 2.19.16
+  - apiVersion: v2
     appVersion: enterprise-2.19.15
     created: "2026-12-03T20:49:16.994175884Z"
     dependencies:
@@ -6449,6 +6474,31 @@ entries:
     - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.20.0/linkerd-enterprise-crds-2.20.0.tgz
     version: 2.20.0
   - apiVersion: v2
+    appVersion: enterprise-2.19.16
+    created: "2026-12-21T14:51:36.758044243Z"
+    dependencies:
+    - name: partials
+      repository: file://../partials
+      version: 0.1.0
+    description: Buoyant Enterprise Linkerd
+    digest: a8cad954d43c26ec88fcf1642aa91f1b693c082e3e9bcf8b4c9776079a02ee30
+    home: https://buoyant.io
+    icon: https://helm.buoyant.cloud/buoyant-icon.svg
+    keywords:
+    - linkerd
+    - Buoyant
+    - Service Mesh
+    kubeVersion: '>=1.22.0-0'
+    maintainers:
+    - email: info@buoyant.io
+      name: BuoyantIO
+      url: https://buoyant.io
+    name: linkerd-enterprise-crds
+    type: application
+    urls:
+    - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.19.16/linkerd-enterprise-crds-2.19.16.tgz
+    version: 2.19.16
+  - apiVersion: v2
     appVersion: enterprise-2.19.15
     created: "2026-12-03T20:49:17.00002954Z"
     dependencies:
@@ -10424,6 +10474,31 @@ entries:
     urls:
     - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.20.0/linkerd-enterprise-multicluster-2.20.0.tgz
     version: 2.20.0
+  - apiVersion: v2
+    appVersion: enterprise-2.19.16
+    created: "2026-12-21T14:51:36.759283503Z"
+    dependencies:
+    - name: partials
+      repository: file://../partials
+      version: 0.1.0
+    description: Buoyant Enterprise Linkerd
+    digest: 989e63338084ef8c4f22aadcb925f2fabe060fde9e1711e7d121fa8c47cb8bd5
+    home: https://buoyant.io
+    icon: https://helm.buoyant.cloud/buoyant-icon.svg
+    keywords:
+    - linkerd
+    - Buoyant
+    - Service Mesh
+    kubeVersion: '>=1.22.0-0'
+    maintainers:
+    - email: info@buoyant.io
+      name: BuoyantIO
+      url: https://buoyant.io
+    name: linkerd-enterprise-multicluster
+    type: application
+    urls:
+    - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/enterprise-2.19.16/linkerd-enterprise-multicluster-2.19.16.tgz
+    version: 2.19.16
   - apiVersion: v2
     appVersion: enterprise-2.19.15
     created: "2026-12-03T20:49:17.00117263Z"
@@ -22329,4 +22404,4 @@ entries:
     urls:
     - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/preview-25.2.2/linkerd-preview-viz-25.2.2.tgz
     version: 25.2.2
-generated: "2026-12-18T00:04:34.769285003Z"
+generated: "2026-12-21T14:51:36.74349064Z"
