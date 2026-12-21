@@ -2,6 +2,31 @@ apiVersion: v1
 entries:
   linkerd-buoyant:
   - apiVersion: v2
+    appVersion: 0.42.1
+    created: "2026-12-21T22:33:28.851328332Z"
+    description: The Buoyant Extension is an aggregate package that includes the Linkerd
+      lifecycle automation operator, the Buoyant Cloud agent, and certain BEL-specific
+      `linkerd` CLI features.
+    digest: 54c8cc8851e5761dfcb48c7f2b9faa8ccaecac5b5777a1299edae61fb6884f49
+    home: https://buoyant.io
+    icon: https://helm.buoyant.cloud/buoyant-icon.svg
+    keywords:
+    - linkerd
+    - Buoyant
+    - Service Mesh
+    kubeVersion: '>=1.21.0-0'
+    maintainers:
+    - email: info@buoyant.io
+      name: BuoyantIO
+      url: https://buoyant.io
+    name: linkerd-buoyant
+    sources:
+    - https://github.com/BuoyantIO/linkerd-buoyant
+    type: application
+    urls:
+    - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/v0.42.1/linkerd-buoyant-0.42.1.tgz
+    version: 0.42.1
+  - apiVersion: v2
     appVersion: 0.42.0
     created: "2026-12-08T19:46:23.498791991Z"
     description: The Buoyant Extension is an aggregate package that includes the Linkerd
@@ -22404,4 +22429,4 @@ entries:
     urls:
     - https://github.com/BuoyantIO/linkerd-buoyant/releases/download/preview-25.2.2/linkerd-preview-viz-25.2.2.tgz
     version: 25.2.2
-generated: "2026-12-21T14:51:36.74349064Z"
+generated: "2026-12-21T22:33:28.85260777Z"
